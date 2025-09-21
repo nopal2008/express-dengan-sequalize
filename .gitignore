@@ -1,0 +1,33 @@
+# Node modules
+node_modules/
+
+# Environment variables
+.env
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+logs
+*.log
+
+# Database config
+config/config.json
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Coverage & build
+coverage/
+dist/
+build/
+
+# Sequelize migrations & seeds (optional kalau nggak mau di push)
+migrations/
+seeders/
+
+# IDE / Editor
+.vscode/
+.idea/
